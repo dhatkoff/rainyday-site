@@ -1,0 +1,169 @@
+body, html {
+    height: 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #000;
+    color: white;
+    position: relative;
+    -webkit-font-smoothing: antialiased; /* for Chrome, Safari */
+    -moz-osx-font-smoothing: grayscale; /* for Firefox */
+    
+}
+
+#small-umbrella {
+    position: absolute;
+    top: 0;
+    left: 0;
+    max-width: 75px;
+    z-index: 10;
+    border: none; /* This removes the border */
+}
+
+.container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    
+    font-family: Quadraat,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,Segoe UI,Roboto,Helvetica Neue,Arial,Noto Sans,sans-serif,Apple Color Emoji,Segoe UI Emoji,Segoe UI Symbol,Noto Color Emoji;
+}
+
+header {
+    display: block;
+    margin: 0 auto;
+}
+
+#logo {
+    display: block;
+    max-width: 450px;
+}
+
+#tagline {
+    font-size: 1.5em;
+    margin-top: 20px;
+}
+
+a {
+    color: white;
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #5271ff;
+    transition: 0.3s;
+}
+
+nav {
+    position: absolute;
+    bottom: 20px;
+    width: 100%;
+    text-align: center;
+}
+
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+
+nav ul li {
+    margin: 0 0px; /* Adjust space between navigation links as needed */
+    display: inline-block; /* Stack items horizontally */
+}
+
+nav ul li:not(:last-child)::after {
+    content: '|'; /* This is your divider */
+    margin-left: 10px; /* Space after link, adjust as needed */
+    margin-right: 10px; /* Space before next link, adjust as needed */
+    color: white; /* Color of the divider */
+}
+
+
+nav ul li:last-child:after { /* Remove divider after the last li */
+    content: none;
+}
+
+nav ul li a {
+    font-size: 0.9em;
+    padding: 10px 10px;
+}
+
+blockquote {
+    font-style: italic;
+    padding: 50px;
+    margin-top: 0px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+h2 {
+    font-size: 1.3em;
+    font-weight: bold;
+    margin-top: 40px;
+    margin-bottom: 0px;
+}
+
+.learning-page-container {
+    display: block;
+}
+
+.learning-page-container header {
+    position: fixed; /* Fixes the header at the top of the page */
+    top: 0;
+    left: 0;
+    width: 100%; /* Makes sure the header spans the full width of the screen */
+    background-color: black; /* Sets the background of the header to black */
+    z-index: 1000; /* Ensures the header stays on top of other content */
+    color: white; /* Sets the text color to white for contrast */
+    padding: 50px 0px; /* Adds some padding within the header */
+    text-align: left;
+}
+
+.learning-container { 
+    max-width: 800px; /* Adjust the width as necessary for optimal line length */
+    margin: 0 auto; /* This centers the container */
+    text-align: left; /* Left-aligns the text within the centered container */
+    padding-top: 100px;
+}
+
+
+
+footer {
+    text-align: center;
+    padding: 20px 0; /* Adjust the padding to increase the space inside the footer */
+    margin-top: 30px; /* Adds space above the footer */
+    background-color: #000; /* Match the background color to your site's theme */
+    color: white; /* Text color */
+    width: 100%;
+    bottom: 0;
+    font-size: 0.8em;
+}
+
+@media only screen and (max-width: 600px) {
+    .container {
+    width: 100%;
+        
+    }
+  
+    nav ul li {
+        padding: 5px 10px; /* Increase padding for tap targets */
+    }
+    
+    blockquote {
+        padding-left: 5px; /* Adjust as needed */
+        padding-right: 5px; /* Adjust as needed */
+    }
+    #logo {
+        max-width: 300px;
+}
+    
+
+  }
+}
