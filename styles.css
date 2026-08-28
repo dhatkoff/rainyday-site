@@ -189,6 +189,13 @@ footer {
     margin-bottom: 0;
 }
 
+.labs-project {
+    font-size: 1.05em;
+    line-height: 1.55;
+    margin-top: 14px;
+    margin-bottom: 0;
+}
+
 .labs-meta {
     font-size: 0.95em;
     line-height: 1.6;
